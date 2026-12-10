@@ -1,0 +1,155 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "shouldTranslate": false
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "shouldTranslate": false
+    },
+    "NSFaceIDUsageDescription": {
+      "comment": "Privacy - Face ID Usage Description",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face ID protège l’accès à vos séances."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face ID protects access to your sessions."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face ID schützt den Zugriff auf Ihre Sitzungen."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face ID protegge l’accesso alle sue sessioni."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face ID protege el acceso a sus sesiones."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Face ID protege o acesso às suas sessões."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Face ID protege o acesso às suas sessões."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "Privacy - Microphone Usage Description",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tembra utilise le microphone pour enregistrer vos séances sur cet iPhone."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tembra uses the microphone to record your sessions on this iPhone."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tembra verwendet das Mikrofon, um Ihre Sitzungen auf diesem iPhone aufzunehmen."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tembra usa il microfono per registrare le sue sessioni su questo iPhone."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tembra usa el micrófono para grabar sus sesiones en este iPhone."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Tembra usa o microfone para gravar suas sessões neste iPhone."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Tembra utiliza o microfone para gravar as suas sessões neste iPhone."
+          }
+        }
+      }
+    },
+    "NSUserTrackingUsageDescription": {
+      "comment": "Privacy - Tracking Usage Description",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre choix permet d’afficher des publicités plus pertinentes. Vos séances, transcriptions et comptes rendus ne sont jamais partagés."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your choice allows more relevant ads to be shown. Your sessions, transcripts and summaries are never shared."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Auswahl ermöglicht relevantere Werbung. Ihre Sitzungen, Transkripte und Zusammenfassungen werden nie geteilt."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La sua scelta consente di mostrare pubblicità più pertinenti. Sessioni, trascrizioni e resoconti non vengono mai condivisi."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Su elección permite mostrar anuncios más relevantes. Sus sesiones, transcripciones y resúmenes nunca se comparten."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua escolha permite exibir anúncios mais relevantes. Suas sessões, transcrições e resumos nunca são compartilhados."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A sua escolha permite apresentar anúncios mais relevantes. As suas sessões, transcrições e resumos nunca são partilhados."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

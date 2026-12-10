@@ -1,0 +1,73 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "Enregistrer une séance avec ${applicationName}": {
+      "localizations": {
+        "fr": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Enregistrer une séance avec ${applicationName}",
+              "Démarrer ou arrêter ${applicationName}"
+            ]
+          }
+        },
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Record a session with ${applicationName}",
+              "Start or stop ${applicationName}"
+            ]
+          }
+        },
+        "de": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Sitzung mit ${applicationName} aufnehmen",
+              "${applicationName} starten oder stoppen"
+            ]
+          }
+        },
+        "it": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Registra una sessione con ${applicationName}",
+              "Avvia o interrompi ${applicationName}"
+            ]
+          }
+        },
+        "es": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Grabar una sesión con ${applicationName}",
+              "Iniciar o detener ${applicationName}"
+            ]
+          }
+        },
+        "pt-BR": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Gravar uma sessão com o ${applicationName}",
+              "Iniciar ou parar o ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Gravar uma sessão com o ${applicationName}",
+              "Iniciar ou parar o ${applicationName}"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

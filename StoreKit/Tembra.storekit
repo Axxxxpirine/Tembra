@@ -1,0 +1,34 @@
+{
+  "identifier" : "5C1E7A3B",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "4.0",
+      "familyShareable" : false,
+      "internalID" : "6743219001",
+      "localizations" : [
+        {
+          "description" : "Retire définitivement le bandeau publicitaire.",
+          "displayName" : "Supprimer la publicité",
+          "locale" : "fr"
+        }
+      ],
+      "productID" : "ch.joey.tembra.removeads",
+      "referenceName" : "Supprimer la publicité",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_locale" : "fr",
+    "_storefront" : "CHE"
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

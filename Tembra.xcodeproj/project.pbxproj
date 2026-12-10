@@ -1,0 +1,1363 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E851EF864EFB1C96939EDA /* JSONValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = F06B45FC6BBB9CC4E12184BF /* JSONValue.swift */; };
+		020F5AB7727F2890D40900C1 /* TranscriptionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A600E5506180D971E79433E /* TranscriptionController.swift */; };
+		02AAFD720FCE000AEAD4E63D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF815869356772CAC2A421A4 /* SettingsView.swift */; };
+		055D2E13977E7CC3FBEAA022 /* DemoContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA828B9A5CBEC46458BDF92C /* DemoContent.swift */; };
+		0889371B06924480C5F436B0 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A1BD656E8462A5C4E341E7 /* Session.swift */; };
+		09990A756A18EA2D7E0D4C2A /* SpeechLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1DA61608CD5ED9744B5175 /* SpeechLanguage.swift */; };
+		1065278F673B7989DA5D415F /* AnalysisProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9E32CEF5784D6D12DB321D9 /* AnalysisProvider.swift */; };
+		12BA69E61275299201A0294E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EBE3A44D63BB96737A6419ED /* Assets.xcassets */; };
+		12E3BBDB4F7BCA30DA3C3315 /* TembraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD8B68FFEFA51444C8C3DE1D /* TembraApp.swift */; };
+		1602F3313E3C45AD117927F3 /* MacAnalysisSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B65752ED28D9A51957196A0 /* MacAnalysisSection.swift */; };
+		1AF00D7D1AAFDBD9B494547A /* Transcription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84383038FB87F71A5416AF04 /* Transcription.swift */; };
+		1C2AC40D9A7885197F754096 /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2F857B0CB8CCE83A24B32EA6 /* ThirdPartyNotices.txt */; };
+		21712BE9BD441221BB7A49AC /* SyntheticFrenchSpeech.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B849590DE77B85925B5F13 /* SyntheticFrenchSpeech.swift */; };
+		2198AAC309D7D5DBE9B99DCF /* TembraMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 472500BDB6E622192433EBCB /* TembraMacApp.swift */; };
+		221390CF6747308A0234F22E /* TextExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88DA5FA1D9D8A01500777C5E /* TextExport.swift */; };
+		23F80D222A3B28B99154BE30 /* CloudBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 442467BBA023B17B97F7B441 /* CloudBackup.swift */; };
+		25113811068534B6AC60AB7E /* SpeechLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1DA61608CD5ED9744B5175 /* SpeechLanguage.swift */; };
+		2730CBE522356CE2FF16E956 /* TembraLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D500D32A3236A11F2076346 /* TembraLinks.swift */; };
+		275CE92481189768D7A56802 /* AudioSessionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB23FCD1E1C656BD704698E /* AudioSessionCoordinator.swift */; };
+		2963E1FE396358E98B303472 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7B5933430D0B37C8C7C5738A /* InfoPlist.xcstrings */; };
+		30989BF7FBB11D72D7DB0EB1 /* SpeechLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1DA61608CD5ED9744B5175 /* SpeechLanguage.swift */; };
+		30AB98EEB70FB705570EBA11 /* TembraFluidAudio in Frameworks */ = {isa = PBXBuildFile; productRef = 72B98223D4BEDCEFEEED5139 /* TembraFluidAudio */; };
+		31A08D8F5A36420ACC9E3893 /* SyntheticFrenchSpeech.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B849590DE77B85925B5F13 /* SyntheticFrenchSpeech.swift */; };
+		35120771BB002D07182593E8 /* AdsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A62EE16301A005A7AE15DA8 /* AdsController.swift */; };
+		36D38743DBA17BD8E6BF17DA /* TembraWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2171C1F50F8D86A5C3C6937C /* TembraWidgets.swift */; };
+		37A9EB05215B68A0966A11DA /* CloudBackupController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E1B66742166377F60D3D07F /* CloudBackupController.swift */; };
+		39B2ACB727BA0A49E0581DF1 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DECBCD2F4CE43D672836DD /* AudioPlayer.swift */; };
+		3AFDB326510E5DF042CA0C80 /* ChatGPTService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6817431F981B84300FC8598 /* ChatGPTService.swift */; };
+		40222E5AD77D6DA96813BD44 /* SessionMerge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93EEBF33C8645F876A5F781 /* SessionMerge.swift */; };
+		40DCDEFE8D74BE5C53C98520 /* SpeakerDiarizationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70CB94DF4E04D00AEEF45B7 /* SpeakerDiarizationEngine.swift */; };
+		43B2F74FA51361B05702958F /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = D475877E8950875278DA4EFF /* AppEnvironment.swift */; };
+		44BFAD992D4E602A299B38CA /* DiarizationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE6BD20FACF1FB83061BF4F /* DiarizationController.swift */; };
+		47DEBE8C20663A3FF3D022F7 /* AccessLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4240477B9E7E571A926CDE52 /* AccessLock.swift */; };
+		497CF86D9CE89F9AC3D43F5F /* CaptureIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A19EE0EDDD48B025F2CBFCC /* CaptureIntents.swift */; };
+		499675C9B73BAEB5ABB95E24 /* Diarization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047A126D18D70008C6EDB77A /* Diarization.swift */; };
+		4AB2B0211230B70826FDB3DC /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A1BD656E8462A5C4E341E7 /* Session.swift */; };
+		4B204FF957F27395E15D770F /* CloudBackupController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E1B66742166377F60D3D07F /* CloudBackupController.swift */; };
+		4C54C60BD4FAF661E8EC9DA4 /* Transcription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84383038FB87F71A5416AF04 /* Transcription.swift */; };
+		4FA0FBDE3BF6D4ED6E9504E8 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86C0832743A2AC04835602FC /* SessionStore.swift */; };
+		58C98753A024EFCBBE35D4A7 /* AppleSpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0487D47F2CF5B34CB40432 /* AppleSpeechEngine.swift */; };
+		5A68BCFA4DF7190FA0786CB3 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31C8F42A0CFB6E50AE04B236 /* LibraryView.swift */; };
+		5DEBA1C468B8FC004C2AB74B /* TextExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88DA5FA1D9D8A01500777C5E /* TextExport.swift */; };
+		5E57DA68A8EA79C9B25561BE /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DECBCD2F4CE43D672836DD /* AudioPlayer.swift */; };
+		608CEFA1F10F0EF89E471F10 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A905AB1CF43F73BAE53937E3 /* PrivacyInfo.xcprivacy */; };
+		66D92519537FE0E8130BBE8C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6537261F2E5E42A3F4ADCC19 /* Localizable.xcstrings */; };
+		67E39F25EA39D40DE53C0DBF /* AccessLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4240477B9E7E571A926CDE52 /* AccessLock.swift */; };
+		6971BF15ACEFE59E5EEE7BF7 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DECBCD2F4CE43D672836DD /* AudioPlayer.swift */; };
+		6D16E1FCC9729DEA7C3CCE65 /* Transcription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84383038FB87F71A5416AF04 /* Transcription.swift */; };
+		6D25A57296C3C429254179F9 /* AudioSessionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB23FCD1E1C656BD704698E /* AudioSessionCoordinator.swift */; };
+		6EDF51E6849990E63621D876 /* Diarization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047A126D18D70008C6EDB77A /* Diarization.swift */; };
+		738FC9E8DA63BDB418290C03 /* TranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6AD68ED92EE8DF271FCB65A /* TranscriptView.swift */; };
+		76C15381160F1BC0F9A04211 /* TembraWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CCA88D49E9AA7077F8E04124 /* TembraWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7F106A440340DE046FB2EB9D /* DemoContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA828B9A5CBEC46458BDF92C /* DemoContent.swift */; };
+		80F105961248236A253114AD /* CaptureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6185FFA501EDD32A1608B799 /* CaptureController.swift */; };
+		84E4E0FEBE6E3F11ACEFBB5F /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86C0832743A2AC04835602FC /* SessionStore.swift */; };
+		8597521CAF2DD2795FB389BC /* AnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D47297549B677ED129C61EEC /* AnalysisView.swift */; };
+		8B10E2A990DD1F00C093F0EC /* TembraFluidAudio in Frameworks */ = {isa = PBXBuildFile; productRef = 512991E73B91691C1E71A65B /* TembraFluidAudio */; };
+		8BF0D866708A7F72F8517E45 /* TembraLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D500D32A3236A11F2076346 /* TembraLinks.swift */; };
+		92066FC38F12F28AFA03E784 /* CaptureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6185FFA501EDD32A1608B799 /* CaptureController.swift */; };
+		97030CE8E92529738103523D /* PlatformStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8019586706B6E68F5947812B /* PlatformStyle.swift */; };
+		9773BA6EB04876FBA303BBFF /* ChatGPTService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6817431F981B84300FC8598 /* ChatGPTService.swift */; };
+		9BF5BD00298C4E89C92951ED /* AppleSpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0487D47F2CF5B34CB40432 /* AppleSpeechEngine.swift */; };
+		9D4D3B99B90016A7FD0F46DC /* DiarizationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE6BD20FACF1FB83061BF4F /* DiarizationController.swift */; };
+		9E076B6E95B30BEFCEC8857A /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 867A4F598274C15FBA48A0AF /* InfoPlist.xcstrings */; };
+		9F28C5FBF632BB0503FEF0A9 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86C0832743A2AC04835602FC /* SessionStore.swift */; };
+		A0FA5C734DE6EB15C17C3ECE /* TembraLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D500D32A3236A11F2076346 /* TembraLinks.swift */; };
+		A1D6B62C2BBA4E46C186CF01 /* ToggleCaptureIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA26DA3E81432E36DE31FBB /* ToggleCaptureIntent.swift */; };
+		A2DF2C95730C0B8A9E9F17AC /* AnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D47297549B677ED129C61EEC /* AnalysisView.swift */; };
+		A588DA99344BE31F3FC73179 /* AnalysisRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE13ED88C6A18915DAB7B50B /* AnalysisRequest.swift */; };
+		A7B3C3FFFA26E97693BDEBB7 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31C8F42A0CFB6E50AE04B236 /* LibraryView.swift */; };
+		A929F2E67FF0818390F32A17 /* PlatformStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8019586706B6E68F5947812B /* PlatformStyle.swift */; };
+		A9AFE8C65466D7CB51CAB346 /* TembraFluidAudio in Frameworks */ = {isa = PBXBuildFile; productRef = DD6DD4655BABBA029329F75C /* TembraFluidAudio */; };
+		ADE476D8DA43660B19AED28E /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 5C087305EC5CF5032444DD08 /* InfoPlist.xcstrings */; };
+		AE31A27AD6869FEBA753C5ED /* AnalysisProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9E32CEF5784D6D12DB321D9 /* AnalysisProvider.swift */; };
+		B0483AF3606CDE4F96508032 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 59797E48882DABD3CA7791C9 /* Localizable.xcstrings */; };
+		B516DAD4BBF57A65C7FE78C2 /* TranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6AD68ED92EE8DF271FCB65A /* TranscriptView.swift */; };
+		B5B06619913584B5B0665684 /* AnalysisRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE13ED88C6A18915DAB7B50B /* AnalysisRequest.swift */; };
+		B7909AE01CA9E163999DB600 /* AppleSpeechTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA4691C93012C156301DF91 /* AppleSpeechTests.swift */; };
+		B7F841FC42E47C1E7885896D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF815869356772CAC2A421A4 /* SettingsView.swift */; };
+		B8246A339FD0A36DBCDDD0E9 /* CloudBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 442467BBA023B17B97F7B441 /* CloudBackup.swift */; };
+		BA6C6B7C6A28BDB15C91B37D /* TextExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88DA5FA1D9D8A01500777C5E /* TextExport.swift */; };
+		BC6769E37233CB98C27BC58F /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6537261F2E5E42A3F4ADCC19 /* Localizable.xcstrings */; };
+		BD3F525DFE3DBC146FEFA74B /* TembraUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2C5C1913D7C3F252D0977F2 /* TembraUITests.swift */; };
+		BDC6FFC68A1715F486ADB4B8 /* TranscriptionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A600E5506180D971E79433E /* TranscriptionController.swift */; };
+		C2404FB31662105427C868D9 /* AnalysisPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95086AEA2436A7D92F8D31E9 /* AnalysisPipeline.swift */; };
+		C263B1898A64E6D862B72CF4 /* CloudBackupController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E1B66742166377F60D3D07F /* CloudBackupController.swift */; };
+		C2D9741E96F6DF210265B671 /* SpeakerDiarizationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70CB94DF4E04D00AEEF45B7 /* SpeakerDiarizationEngine.swift */; };
+		C3BFD17FA501157B026E364E /* MacLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE9D6B9A366DC090182B94AF /* MacLibraryView.swift */; };
+		C67E4DE4B131D4C0475D6333 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = D475877E8950875278DA4EFF /* AppEnvironment.swift */; };
+		C6D310376CCAB1BF26ADA40B /* TranscriptionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A600E5506180D971E79433E /* TranscriptionController.swift */; };
+		C71AA920530A55B80FB64143 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A1BD656E8462A5C4E341E7 /* Session.swift */; };
+		C8088820233904257A198B78 /* ChatGPTFixtureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F696B2400564231F8FF75FC /* ChatGPTFixtureTests.swift */; };
+		C9E0DE7435B7E4A48BC45A1D /* AudioSessionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB23FCD1E1C656BD704698E /* AudioSessionCoordinator.swift */; };
+		D09CC66F56E56AC4817C541F /* DiarizationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE6BD20FACF1FB83061BF4F /* DiarizationController.swift */; };
+		D23080F644847905F8E7F91D /* AnalysisPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95086AEA2436A7D92F8D31E9 /* AnalysisPipeline.swift */; };
+		D2C6E43EA3BE1B690398C352 /* CaptureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6185FFA501EDD32A1608B799 /* CaptureController.swift */; };
+		D31C7F8EC231EB37EA1C7586 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604C9185F400FB74B83E1194 /* SessionView.swift */; };
+		D590C9947D2F906C5D47E11B /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = D475877E8950875278DA4EFF /* AppEnvironment.swift */; };
+		DB0D6F41BF76A2F9C49507B4 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 95E684B13BF7A796DD9F11F4 /* GoogleMobileAds */; };
+		DD29B1D7C8AD495BEDF1E128 /* CaptureActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB160823EFAC73C90B3FC6BC /* CaptureActivity.swift */; };
+		DDE158BAD3E659AC60F57649 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EBE3A44D63BB96737A6419ED /* Assets.xcassets */; };
+		DE31CD1C644E0C3022DBBC2A /* SessionMerge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93EEBF33C8645F876A5F781 /* SessionMerge.swift */; };
+		DF6969965130BEDCE5C3EDF3 /* DemoContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA828B9A5CBEC46458BDF92C /* DemoContent.swift */; };
+		E01059BDF548BA4D5F2FD33B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A905AB1CF43F73BAE53937E3 /* PrivacyInfo.xcprivacy */; };
+		E0B69D193716A7D80C833C98 /* fixture_provider.py in Resources */ = {isa = PBXBuildFile; fileRef = 3B78D116009D003087F223FC /* fixture_provider.py */; };
+		E0E42B9CCF9421278D3A1AE7 /* Diarization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047A126D18D70008C6EDB77A /* Diarization.swift */; };
+		E2A0A45FD34B9D55FDD885F2 /* AdViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 354A37010C347F0140FCC48D /* AdViews.swift */; };
+		E2A4EB3AAA429162AFE7003D /* AccessLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4240477B9E7E571A926CDE52 /* AccessLock.swift */; };
+		E49CCF1CD536296DBBACF5C5 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1A8FEEA1900A29CBF4D28A17 /* AppShortcuts.xcstrings */; };
+		E4DDF413DBECABA2169D233A /* LocalEnginesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93E2F3D4127C8711A3B0F2CF /* LocalEnginesTests.swift */; };
+		E607159912F394B7FFDE9EEF /* GoogleUserMessagingPlatform in Frameworks */ = {isa = PBXBuildFile; productRef = C30DBC23CC7596CC83A3A2DD /* GoogleUserMessagingPlatform */; };
+		E746988E27F5B19E3E290073 /* JSONValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = F06B45FC6BBB9CC4E12184BF /* JSONValue.swift */; };
+		EAF0C043A7580B4125C12638 /* ToggleCaptureIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA26DA3E81432E36DE31FBB /* ToggleCaptureIntent.swift */; };
+		EF11A25B4CB701509E863EDA /* SessionMerge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93EEBF33C8645F876A5F781 /* SessionMerge.swift */; };
+		F23C5FF714A09875FFB0650C /* CloudBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 442467BBA023B17B97F7B441 /* CloudBackup.swift */; };
+		F403587B637F10A9BCE06429 /* SpeakerDiarizationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70CB94DF4E04D00AEEF45B7 /* SpeakerDiarizationEngine.swift */; };
+		F7AD09A3622271AA7388B674 /* CaptureActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB160823EFAC73C90B3FC6BC /* CaptureActivity.swift */; };
+		F7EFCA1F23B2C8E88038C505 /* AppleSpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0487D47F2CF5B34CB40432 /* AppleSpeechEngine.swift */; };
+		F81D0E31F9511302C6712EBC /* CodexAppServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327614BF637DD6731201884F /* CodexAppServer.swift */; };
+		FBD42C82BB373DB16D489F39 /* CodexAppServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327614BF637DD6731201884F /* CodexAppServer.swift */; };
+		FDC6C08BCF08D9FA76F2F3A7 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604C9185F400FB74B83E1194 /* SessionView.swift */; };
+		FE06657C111DE1D479F2A37E /* AnalysisRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE13ED88C6A18915DAB7B50B /* AnalysisRequest.swift */; };
+		FECA6F292157E230B95A7E2C /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2F857B0CB8CCE83A24B32EA6 /* ThirdPartyNotices.txt */; };
+		FEED58AE56784B112E4E1FCD /* AnalysisProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9E32CEF5784D6D12DB321D9 /* AnalysisProvider.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2FB83E36527CF0214A29FE81 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3221D14963C909A186070CAC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 32EDD763E5D0D25A427E15D2;
+			remoteInfo = TembraWidgets;
+		};
+		EAC8F8472ED3B60E41E0CB89 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3221D14963C909A186070CAC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 691F9AA84FD6F23AFC1770EA;
+			remoteInfo = Tembra;
+		};
+		F447593B8F04404075B2148C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3221D14963C909A186070CAC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 691F9AA84FD6F23AFC1770EA;
+			remoteInfo = Tembra;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A6BD238DFAF3745B78D44104 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				76C15381160F1BC0F9A04211 /* TembraWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		047A126D18D70008C6EDB77A /* Diarization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diarization.swift; sourceTree = "<group>"; };
+		08B3CE536572CA2912B7870F /* TembraMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TembraMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A8FEEA1900A29CBF4D28A17 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		2171C1F50F8D86A5C3C6937C /* TembraWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TembraWidgets.swift; sourceTree = "<group>"; };
+		2330FE0FFD4F79712B4AEAE3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2A600E5506180D971E79433E /* TranscriptionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionController.swift; sourceTree = "<group>"; };
+		2F857B0CB8CCE83A24B32EA6 /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ThirdPartyNotices.txt; sourceTree = "<group>"; };
+		31C8F42A0CFB6E50AE04B236 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		327614BF637DD6731201884F /* CodexAppServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexAppServer.swift; sourceTree = "<group>"; };
+		354A37010C347F0140FCC48D /* AdViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdViews.swift; sourceTree = "<group>"; };
+		3A19EE0EDDD48B025F2CBFCC /* CaptureIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureIntents.swift; sourceTree = "<group>"; };
+		3B78D116009D003087F223FC /* fixture_provider.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = fixture_provider.py; sourceTree = "<group>"; };
+		4240477B9E7E571A926CDE52 /* AccessLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessLock.swift; sourceTree = "<group>"; };
+		442467BBA023B17B97F7B441 /* CloudBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudBackup.swift; sourceTree = "<group>"; };
+		44EB3308E164345E4C61E3DF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		46021CD52E3A8A88D0DB51D0 /* Tembra.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Tembra.entitlements; sourceTree = "<group>"; };
+		472500BDB6E622192433EBCB /* TembraMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TembraMacApp.swift; sourceTree = "<group>"; };
+		4A62EE16301A005A7AE15DA8 /* AdsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsController.swift; sourceTree = "<group>"; };
+		56DECBCD2F4CE43D672836DD /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		59797E48882DABD3CA7791C9 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		5C087305EC5CF5032444DD08 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		5D1DA61608CD5ED9744B5175 /* SpeechLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechLanguage.swift; sourceTree = "<group>"; };
+		5FA26DA3E81432E36DE31FBB /* ToggleCaptureIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleCaptureIntent.swift; sourceTree = "<group>"; };
+		604C9185F400FB74B83E1194 /* SessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionView.swift; sourceTree = "<group>"; };
+		6185FFA501EDD32A1608B799 /* CaptureController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureController.swift; sourceTree = "<group>"; };
+		64B849590DE77B85925B5F13 /* SyntheticFrenchSpeech.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyntheticFrenchSpeech.swift; sourceTree = "<group>"; };
+		6537261F2E5E42A3F4ADCC19 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		6D500D32A3236A11F2076346 /* TembraLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TembraLinks.swift; sourceTree = "<group>"; };
+		7B5933430D0B37C8C7C5738A /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		7E1B66742166377F60D3D07F /* CloudBackupController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudBackupController.swift; sourceTree = "<group>"; };
+		8019586706B6E68F5947812B /* PlatformStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformStyle.swift; sourceTree = "<group>"; };
+		84383038FB87F71A5416AF04 /* Transcription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transcription.swift; sourceTree = "<group>"; };
+		867A4F598274C15FBA48A0AF /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		86C0832743A2AC04835602FC /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		88DA5FA1D9D8A01500777C5E /* TextExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextExport.swift; sourceTree = "<group>"; };
+		8AA4691C93012C156301DF91 /* AppleSpeechTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSpeechTests.swift; sourceTree = "<group>"; };
+		8FE6BD20FACF1FB83061BF4F /* DiarizationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiarizationController.swift; sourceTree = "<group>"; };
+		93E2F3D4127C8711A3B0F2CF /* LocalEnginesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalEnginesTests.swift; sourceTree = "<group>"; };
+		9463273A52568B52217E8DED /* TembraUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TembraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		95086AEA2436A7D92F8D31E9 /* AnalysisPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisPipeline.swift; sourceTree = "<group>"; };
+		95A1BD656E8462A5C4E341E7 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		9B65752ED28D9A51957196A0 /* MacAnalysisSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacAnalysisSection.swift; sourceTree = "<group>"; };
+		9BB23FCD1E1C656BD704698E /* AudioSessionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionCoordinator.swift; sourceTree = "<group>"; };
+		9F696B2400564231F8FF75FC /* ChatGPTFixtureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTFixtureTests.swift; sourceTree = "<group>"; };
+		A905AB1CF43F73BAE53937E3 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B6817431F981B84300FC8598 /* ChatGPTService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTService.swift; sourceTree = "<group>"; };
+		B93EEBF33C8645F876A5F781 /* SessionMerge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionMerge.swift; sourceTree = "<group>"; };
+		BA3A485276E5E457F9C941CF /* TembraMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TembraMac.entitlements; sourceTree = "<group>"; };
+		BA828B9A5CBEC46458BDF92C /* DemoContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoContent.swift; sourceTree = "<group>"; };
+		BEBF30437EBC1E19956AB670 /* Tembra.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Tembra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9E32CEF5784D6D12DB321D9 /* AnalysisProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisProvider.swift; sourceTree = "<group>"; };
+		CB160823EFAC73C90B3FC6BC /* CaptureActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureActivity.swift; sourceTree = "<group>"; };
+		CCA88D49E9AA7077F8E04124 /* TembraWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = TembraWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2C5C1913D7C3F252D0977F2 /* TembraUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TembraUITests.swift; sourceTree = "<group>"; };
+		D47297549B677ED129C61EEC /* AnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisView.swift; sourceTree = "<group>"; };
+		D475877E8950875278DA4EFF /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		D4A9C5B3DBA6938D5319FC4A /* TembraFluidAudio */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TembraFluidAudio; path = Packages/TembraFluidAudio; sourceTree = SOURCE_ROOT; };
+		D6AD68ED92EE8DF271FCB65A /* TranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptView.swift; sourceTree = "<group>"; };
+		D70CB94DF4E04D00AEEF45B7 /* SpeakerDiarizationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakerDiarizationEngine.swift; sourceTree = "<group>"; };
+		DB0487D47F2CF5B34CB40432 /* AppleSpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSpeechEngine.swift; sourceTree = "<group>"; };
+		DD8B68FFEFA51444C8C3DE1D /* TembraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TembraApp.swift; sourceTree = "<group>"; };
+		DE9D6B9A366DC090182B94AF /* MacLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacLibraryView.swift; sourceTree = "<group>"; };
+		E5CEF0025B443B6052CB99F3 /* TembraMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TembraMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EBE3A44D63BB96737A6419ED /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EE13ED88C6A18915DAB7B50B /* AnalysisRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisRequest.swift; sourceTree = "<group>"; };
+		EF815869356772CAC2A421A4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F06B45FC6BBB9CC4E12184BF /* JSONValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONValue.swift; sourceTree = "<group>"; };
+		F58C85C13F9F031A8B0D1783 /* TembraIntegrationTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TembraIntegrationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F83DF1B72127A76B38D21029 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		02ACA44A784C5CF36C81432A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B10E2A990DD1F00C093F0EC /* TembraFluidAudio in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		63CB56FD4F8D9DE2AEF9A794 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9AFE8C65466D7CB51CAB346 /* TembraFluidAudio in Frameworks */,
+				DB0D6F41BF76A2F9C49507B4 /* GoogleMobileAds in Frameworks */,
+				E607159912F394B7FFDE9EEF /* GoogleUserMessagingPlatform in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EB236CE45B0A0D32E55391E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30AB98EEB70FB705570EBA11 /* TembraFluidAudio in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		013DD91A041BFED3A0AF45DC /* TembraWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				F83DF1B72127A76B38D21029 /* Info.plist */,
+				5C087305EC5CF5032444DD08 /* InfoPlist.xcstrings */,
+				59797E48882DABD3CA7791C9 /* Localizable.xcstrings */,
+				2171C1F50F8D86A5C3C6937C /* TembraWidgets.swift */,
+			);
+			path = TembraWidgets;
+			sourceTree = "<group>";
+		};
+		0C929BBCEB86DB372F48C329 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EE13ED88C6A18915DAB7B50B /* AnalysisRequest.swift */,
+				442467BBA023B17B97F7B441 /* CloudBackup.swift */,
+				047A126D18D70008C6EDB77A /* Diarization.swift */,
+				95A1BD656E8462A5C4E341E7 /* Session.swift */,
+				B93EEBF33C8645F876A5F781 /* SessionMerge.swift */,
+				86C0832743A2AC04835602FC /* SessionStore.swift */,
+				5D1DA61608CD5ED9744B5175 /* SpeechLanguage.swift */,
+				88DA5FA1D9D8A01500777C5E /* TextExport.swift */,
+				84383038FB87F71A5416AF04 /* Transcription.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		16EFA8B2FDD4C17048E3CA5A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EBE3A44D63BB96737A6419ED /* Assets.xcassets */,
+				6537261F2E5E42A3F4ADCC19 /* Localizable.xcstrings */,
+				A905AB1CF43F73BAE53937E3 /* PrivacyInfo.xcprivacy */,
+				9BDFC67B8D3E2BDD058C19C4 /* Licenses */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		22DC2FA6C2002C527D05DEC1 /* ChatGPT */ = {
+			isa = PBXGroup;
+			children = (
+				95086AEA2436A7D92F8D31E9 /* AnalysisPipeline.swift */,
+				B6817431F981B84300FC8598 /* ChatGPTService.swift */,
+				327614BF637DD6731201884F /* CodexAppServer.swift */,
+				F06B45FC6BBB9CC4E12184BF /* JSONValue.swift */,
+			);
+			path = ChatGPT;
+			sourceTree = "<group>";
+		};
+		311DA7213D20D31E2A858735 /* TembraMac */ = {
+			isa = PBXGroup;
+			children = (
+				1A8FEEA1900A29CBF4D28A17 /* AppShortcuts.xcstrings */,
+				3A19EE0EDDD48B025F2CBFCC /* CaptureIntents.swift */,
+				44EB3308E164345E4C61E3DF /* Info.plist */,
+				7B5933430D0B37C8C7C5738A /* InfoPlist.xcstrings */,
+				BA3A485276E5E457F9C941CF /* TembraMac.entitlements */,
+				472500BDB6E622192433EBCB /* TembraMacApp.swift */,
+				22DC2FA6C2002C527D05DEC1 /* ChatGPT */,
+				3F6AABE78C914A0FFD92E923 /* UI */,
+			);
+			path = TembraMac;
+			sourceTree = "<group>";
+		};
+		36F9F458EEE069696FDCE8F3 = {
+			isa = PBXGroup;
+			children = (
+				5FF36F4A755DE4979BB59917 /* IntegrationTests */,
+				695F2C6D321F80F5492993B3 /* Packages */,
+				B015A62682C1326429497D38 /* Shared */,
+				95E2BD84203377884D68385F /* Tembra */,
+				311DA7213D20D31E2A858735 /* TembraMac */,
+				65FB3225B5A138CA75B32F75 /* TembraMacTests */,
+				013DD91A041BFED3A0AF45DC /* TembraWidgets */,
+				8303CCDB733FE21FE4F5E94C /* TestSupport */,
+				FA603AEDB819771761AE43C1 /* UITests */,
+				648809088FD7931E1CE94B5C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3F6AABE78C914A0FFD92E923 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				9B65752ED28D9A51957196A0 /* MacAnalysisSection.swift */,
+				DE9D6B9A366DC090182B94AF /* MacLibraryView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		52BBA83451627935F1054C57 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				D47297549B677ED129C61EEC /* AnalysisView.swift */,
+				31C8F42A0CFB6E50AE04B236 /* LibraryView.swift */,
+				8019586706B6E68F5947812B /* PlatformStyle.swift */,
+				604C9185F400FB74B83E1194 /* SessionView.swift */,
+				EF815869356772CAC2A421A4 /* SettingsView.swift */,
+				D6AD68ED92EE8DF271FCB65A /* TranscriptView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		5FF36F4A755DE4979BB59917 /* IntegrationTests */ = {
+			isa = PBXGroup;
+			children = (
+				8AA4691C93012C156301DF91 /* AppleSpeechTests.swift */,
+			);
+			path = IntegrationTests;
+			sourceTree = "<group>";
+		};
+		648809088FD7931E1CE94B5C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BEBF30437EBC1E19956AB670 /* Tembra.app */,
+				F58C85C13F9F031A8B0D1783 /* TembraIntegrationTests.xctest */,
+				08B3CE536572CA2912B7870F /* TembraMac.app */,
+				E5CEF0025B443B6052CB99F3 /* TembraMacTests.xctest */,
+				9463273A52568B52217E8DED /* TembraUITests.xctest */,
+				CCA88D49E9AA7077F8E04124 /* TembraWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		65FB3225B5A138CA75B32F75 /* TembraMacTests */ = {
+			isa = PBXGroup;
+			children = (
+				9F696B2400564231F8FF75FC /* ChatGPTFixtureTests.swift */,
+				3B78D116009D003087F223FC /* fixture_provider.py */,
+				93E2F3D4127C8711A3B0F2CF /* LocalEnginesTests.swift */,
+			);
+			path = TembraMacTests;
+			sourceTree = "<group>";
+		};
+		695F2C6D321F80F5492993B3 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D4A9C5B3DBA6938D5319FC4A /* TembraFluidAudio */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		8303CCDB733FE21FE4F5E94C /* TestSupport */ = {
+			isa = PBXGroup;
+			children = (
+				64B849590DE77B85925B5F13 /* SyntheticFrenchSpeech.swift */,
+			);
+			path = TestSupport;
+			sourceTree = "<group>";
+		};
+		95E2BD84203377884D68385F /* Tembra */ = {
+			isa = PBXGroup;
+			children = (
+				2330FE0FFD4F79712B4AEAE3 /* Info.plist */,
+				867A4F598274C15FBA48A0AF /* InfoPlist.xcstrings */,
+				46021CD52E3A8A88D0DB51D0 /* Tembra.entitlements */,
+				DD8B68FFEFA51444C8C3DE1D /* TembraApp.swift */,
+				0C929BBCEB86DB372F48C329 /* Core */,
+				A79ECB1C789E3F4EB402550A /* Monetization */,
+				16EFA8B2FDD4C17048E3CA5A /* Resources */,
+				AA3FE24ECF68BEE7253FF959 /* Services */,
+				52BBA83451627935F1054C57 /* UI */,
+			);
+			path = Tembra;
+			sourceTree = "<group>";
+		};
+		9BDFC67B8D3E2BDD058C19C4 /* Licenses */ = {
+			isa = PBXGroup;
+			children = (
+				2F857B0CB8CCE83A24B32EA6 /* ThirdPartyNotices.txt */,
+			);
+			path = Licenses;
+			sourceTree = "<group>";
+		};
+		A79ECB1C789E3F4EB402550A /* Monetization */ = {
+			isa = PBXGroup;
+			children = (
+				4A62EE16301A005A7AE15DA8 /* AdsController.swift */,
+				354A37010C347F0140FCC48D /* AdViews.swift */,
+			);
+			path = Monetization;
+			sourceTree = "<group>";
+		};
+		AA3FE24ECF68BEE7253FF959 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4240477B9E7E571A926CDE52 /* AccessLock.swift */,
+				C9E32CEF5784D6D12DB321D9 /* AnalysisProvider.swift */,
+				D475877E8950875278DA4EFF /* AppEnvironment.swift */,
+				DB0487D47F2CF5B34CB40432 /* AppleSpeechEngine.swift */,
+				56DECBCD2F4CE43D672836DD /* AudioPlayer.swift */,
+				9BB23FCD1E1C656BD704698E /* AudioSessionCoordinator.swift */,
+				6185FFA501EDD32A1608B799 /* CaptureController.swift */,
+				7E1B66742166377F60D3D07F /* CloudBackupController.swift */,
+				BA828B9A5CBEC46458BDF92C /* DemoContent.swift */,
+				8FE6BD20FACF1FB83061BF4F /* DiarizationController.swift */,
+				D70CB94DF4E04D00AEEF45B7 /* SpeakerDiarizationEngine.swift */,
+				6D500D32A3236A11F2076346 /* TembraLinks.swift */,
+				2A600E5506180D971E79433E /* TranscriptionController.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B015A62682C1326429497D38 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CB160823EFAC73C90B3FC6BC /* CaptureActivity.swift */,
+				5FA26DA3E81432E36DE31FBB /* ToggleCaptureIntent.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		FA603AEDB819771761AE43C1 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				D2C5C1913D7C3F252D0977F2 /* TembraUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0B4E896DFC4B922B97729CC4 /* TembraIntegrationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C842EAF92400B93BE55E883 /* Build configuration list for PBXNativeTarget "TembraIntegrationTests" */;
+			buildPhases = (
+				19FDAB0623572F22AC2BE7DD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				743968A412ED2BF52ABC6D09 /* PBXTargetDependency */,
+			);
+			name = TembraIntegrationTests;
+			packageProductDependencies = (
+			);
+			productName = TembraIntegrationTests;
+			productReference = F58C85C13F9F031A8B0D1783 /* TembraIntegrationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		32EDD763E5D0D25A427E15D2 /* TembraWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1011828666F0DAF7AC9C824 /* Build configuration list for PBXNativeTarget "TembraWidgets" */;
+			buildPhases = (
+				8D253BB863957F22F050A39C /* Sources */,
+				46494728250519F60728C737 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TembraWidgets;
+			packageProductDependencies = (
+			);
+			productName = TembraWidgets;
+			productReference = CCA88D49E9AA7077F8E04124 /* TembraWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4FF6917CB8B6872EAED73392 /* TembraMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08C45FC5EADCC849C9B62E7A /* Build configuration list for PBXNativeTarget "TembraMac" */;
+			buildPhases = (
+				908A0E35991A6500BBD377A1 /* Sources */,
+				4948B300EEE6FDC626902C62 /* Resources */,
+				6EB236CE45B0A0D32E55391E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TembraMac;
+			packageProductDependencies = (
+				72B98223D4BEDCEFEEED5139 /* TembraFluidAudio */,
+			);
+			productName = TembraMac;
+			productReference = 08B3CE536572CA2912B7870F /* TembraMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		691F9AA84FD6F23AFC1770EA /* Tembra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C68EAB8E8DA1FA1322802E7D /* Build configuration list for PBXNativeTarget "Tembra" */;
+			buildPhases = (
+				165D770E8E906B2D56E980C6 /* Sources */,
+				E7D579ACDF32595008C7A250 /* Resources */,
+				63CB56FD4F8D9DE2AEF9A794 /* Frameworks */,
+				A6BD238DFAF3745B78D44104 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D6957803EB540BEE78FD72D1 /* PBXTargetDependency */,
+			);
+			name = Tembra;
+			packageProductDependencies = (
+				DD6DD4655BABBA029329F75C /* TembraFluidAudio */,
+				95E684B13BF7A796DD9F11F4 /* GoogleMobileAds */,
+				C30DBC23CC7596CC83A3A2DD /* GoogleUserMessagingPlatform */,
+			);
+			productName = Tembra;
+			productReference = BEBF30437EBC1E19956AB670 /* Tembra.app */;
+			productType = "com.apple.product-type.application";
+		};
+		732C2C77757CBD3005B222FB /* TembraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5709ACE2F9F0E6F3E0FE505F /* Build configuration list for PBXNativeTarget "TembraUITests" */;
+			buildPhases = (
+				33542C3D994531479CF28F01 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6FFBCABFD5F6B4FCEE54E359 /* PBXTargetDependency */,
+			);
+			name = TembraUITests;
+			packageProductDependencies = (
+			);
+			productName = TembraUITests;
+			productReference = 9463273A52568B52217E8DED /* TembraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F657F3D0EC742557513188C8 /* TembraMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D40552E432D07ECC829D9964 /* Build configuration list for PBXNativeTarget "TembraMacTests" */;
+			buildPhases = (
+				B82649E93DEC6EF9BE68C77F /* Sources */,
+				EBBB9B5FBE0A38CA3CAD1B42 /* Resources */,
+				02ACA44A784C5CF36C81432A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TembraMacTests;
+			packageProductDependencies = (
+				512991E73B91691C1E71A65B /* TembraFluidAudio */,
+			);
+			productName = TembraMacTests;
+			productReference = E5CEF0025B443B6052CB99F3 /* TembraMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3221D14963C909A186070CAC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0B4E896DFC4B922B97729CC4 = {
+						DevelopmentTeam = 5FM4XV9BSQ;
+						ProvisioningStyle = Automatic;
+					};
+					32EDD763E5D0D25A427E15D2 = {
+						DevelopmentTeam = 5FM4XV9BSQ;
+						ProvisioningStyle = Automatic;
+					};
+					4FF6917CB8B6872EAED73392 = {
+						DevelopmentTeam = 5FM4XV9BSQ;
+						ProvisioningStyle = Automatic;
+					};
+					691F9AA84FD6F23AFC1770EA = {
+						DevelopmentTeam = 5FM4XV9BSQ;
+						ProvisioningStyle = Automatic;
+					};
+					732C2C77757CBD3005B222FB = {
+						DevelopmentTeam = 5FM4XV9BSQ;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 691F9AA84FD6F23AFC1770EA;
+					};
+					F657F3D0EC742557513188C8 = {
+						DevelopmentTeam = 5FM4XV9BSQ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C3F3C78FE017772BC2CC647C /* Build configuration list for PBXProject "Tembra" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+				es,
+				fr,
+				it,
+				"pt-BR",
+				"pt-PT",
+			);
+			mainGroup = 36F9F458EEE069696FDCE8F3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0765D2027B8DCE8D5E51A5C2 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+				38925B6BE3EF08E91BF74722 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */,
+				C78BDAFE5D31FF9313E7E54D /* XCLocalSwiftPackageReference "Packages/TembraFluidAudio" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 648809088FD7931E1CE94B5C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				691F9AA84FD6F23AFC1770EA /* Tembra */,
+				0B4E896DFC4B922B97729CC4 /* TembraIntegrationTests */,
+				4FF6917CB8B6872EAED73392 /* TembraMac */,
+				F657F3D0EC742557513188C8 /* TembraMacTests */,
+				732C2C77757CBD3005B222FB /* TembraUITests */,
+				32EDD763E5D0D25A427E15D2 /* TembraWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		46494728250519F60728C737 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADE476D8DA43660B19AED28E /* InfoPlist.xcstrings in Resources */,
+				B0483AF3606CDE4F96508032 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4948B300EEE6FDC626902C62 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E49CCF1CD536296DBBACF5C5 /* AppShortcuts.xcstrings in Resources */,
+				12BA69E61275299201A0294E /* Assets.xcassets in Resources */,
+				2963E1FE396358E98B303472 /* InfoPlist.xcstrings in Resources */,
+				BC6769E37233CB98C27BC58F /* Localizable.xcstrings in Resources */,
+				E01059BDF548BA4D5F2FD33B /* PrivacyInfo.xcprivacy in Resources */,
+				FECA6F292157E230B95A7E2C /* ThirdPartyNotices.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7D579ACDF32595008C7A250 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDE158BAD3E659AC60F57649 /* Assets.xcassets in Resources */,
+				9E076B6E95B30BEFCEC8857A /* InfoPlist.xcstrings in Resources */,
+				66D92519537FE0E8130BBE8C /* Localizable.xcstrings in Resources */,
+				608CEFA1F10F0EF89E471F10 /* PrivacyInfo.xcprivacy in Resources */,
+				1C2AC40D9A7885197F754096 /* ThirdPartyNotices.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBBB9B5FBE0A38CA3CAD1B42 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0B69D193716A7D80C833C98 /* fixture_provider.py in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		165D770E8E906B2D56E980C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2A4EB3AAA429162AFE7003D /* AccessLock.swift in Sources */,
+				E2A0A45FD34B9D55FDD885F2 /* AdViews.swift in Sources */,
+				35120771BB002D07182593E8 /* AdsController.swift in Sources */,
+				FEED58AE56784B112E4E1FCD /* AnalysisProvider.swift in Sources */,
+				FE06657C111DE1D479F2A37E /* AnalysisRequest.swift in Sources */,
+				A2DF2C95730C0B8A9E9F17AC /* AnalysisView.swift in Sources */,
+				C67E4DE4B131D4C0475D6333 /* AppEnvironment.swift in Sources */,
+				9BF5BD00298C4E89C92951ED /* AppleSpeechEngine.swift in Sources */,
+				6971BF15ACEFE59E5EEE7BF7 /* AudioPlayer.swift in Sources */,
+				C9E0DE7435B7E4A48BC45A1D /* AudioSessionCoordinator.swift in Sources */,
+				DD29B1D7C8AD495BEDF1E128 /* CaptureActivity.swift in Sources */,
+				D2C6E43EA3BE1B690398C352 /* CaptureController.swift in Sources */,
+				B8246A339FD0A36DBCDDD0E9 /* CloudBackup.swift in Sources */,
+				37A9EB05215B68A0966A11DA /* CloudBackupController.swift in Sources */,
+				DF6969965130BEDCE5C3EDF3 /* DemoContent.swift in Sources */,
+				6EDF51E6849990E63621D876 /* Diarization.swift in Sources */,
+				44BFAD992D4E602A299B38CA /* DiarizationController.swift in Sources */,
+				5A68BCFA4DF7190FA0786CB3 /* LibraryView.swift in Sources */,
+				A929F2E67FF0818390F32A17 /* PlatformStyle.swift in Sources */,
+				C71AA920530A55B80FB64143 /* Session.swift in Sources */,
+				40222E5AD77D6DA96813BD44 /* SessionMerge.swift in Sources */,
+				84E4E0FEBE6E3F11ACEFBB5F /* SessionStore.swift in Sources */,
+				D31C7F8EC231EB37EA1C7586 /* SessionView.swift in Sources */,
+				02AAFD720FCE000AEAD4E63D /* SettingsView.swift in Sources */,
+				40DCDEFE8D74BE5C53C98520 /* SpeakerDiarizationEngine.swift in Sources */,
+				09990A756A18EA2D7E0D4C2A /* SpeechLanguage.swift in Sources */,
+				12E3BBDB4F7BCA30DA3C3315 /* TembraApp.swift in Sources */,
+				8BF0D866708A7F72F8517E45 /* TembraLinks.swift in Sources */,
+				5DEBA1C468B8FC004C2AB74B /* TextExport.swift in Sources */,
+				EAF0C043A7580B4125C12638 /* ToggleCaptureIntent.swift in Sources */,
+				738FC9E8DA63BDB418290C03 /* TranscriptView.swift in Sources */,
+				6D16E1FCC9729DEA7C3CCE65 /* Transcription.swift in Sources */,
+				C6D310376CCAB1BF26ADA40B /* TranscriptionController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19FDAB0623572F22AC2BE7DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7909AE01CA9E163999DB600 /* AppleSpeechTests.swift in Sources */,
+				21712BE9BD441221BB7A49AC /* SyntheticFrenchSpeech.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33542C3D994531479CF28F01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD3F525DFE3DBC146FEFA74B /* TembraUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D253BB863957F22F050A39C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7AD09A3622271AA7388B674 /* CaptureActivity.swift in Sources */,
+				36D38743DBA17BD8E6BF17DA /* TembraWidgets.swift in Sources */,
+				A1D6B62C2BBA4E46C186CF01 /* ToggleCaptureIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		908A0E35991A6500BBD377A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47DEBE8C20663A3FF3D022F7 /* AccessLock.swift in Sources */,
+				D23080F644847905F8E7F91D /* AnalysisPipeline.swift in Sources */,
+				AE31A27AD6869FEBA753C5ED /* AnalysisProvider.swift in Sources */,
+				A588DA99344BE31F3FC73179 /* AnalysisRequest.swift in Sources */,
+				8597521CAF2DD2795FB389BC /* AnalysisView.swift in Sources */,
+				D590C9947D2F906C5D47E11B /* AppEnvironment.swift in Sources */,
+				58C98753A024EFCBBE35D4A7 /* AppleSpeechEngine.swift in Sources */,
+				5E57DA68A8EA79C9B25561BE /* AudioPlayer.swift in Sources */,
+				275CE92481189768D7A56802 /* AudioSessionCoordinator.swift in Sources */,
+				80F105961248236A253114AD /* CaptureController.swift in Sources */,
+				497CF86D9CE89F9AC3D43F5F /* CaptureIntents.swift in Sources */,
+				9773BA6EB04876FBA303BBFF /* ChatGPTService.swift in Sources */,
+				23F80D222A3B28B99154BE30 /* CloudBackup.swift in Sources */,
+				C263B1898A64E6D862B72CF4 /* CloudBackupController.swift in Sources */,
+				FBD42C82BB373DB16D489F39 /* CodexAppServer.swift in Sources */,
+				7F106A440340DE046FB2EB9D /* DemoContent.swift in Sources */,
+				499675C9B73BAEB5ABB95E24 /* Diarization.swift in Sources */,
+				9D4D3B99B90016A7FD0F46DC /* DiarizationController.swift in Sources */,
+				00E851EF864EFB1C96939EDA /* JSONValue.swift in Sources */,
+				A7B3C3FFFA26E97693BDEBB7 /* LibraryView.swift in Sources */,
+				1602F3313E3C45AD117927F3 /* MacAnalysisSection.swift in Sources */,
+				C3BFD17FA501157B026E364E /* MacLibraryView.swift in Sources */,
+				97030CE8E92529738103523D /* PlatformStyle.swift in Sources */,
+				4AB2B0211230B70826FDB3DC /* Session.swift in Sources */,
+				EF11A25B4CB701509E863EDA /* SessionMerge.swift in Sources */,
+				4FA0FBDE3BF6D4ED6E9504E8 /* SessionStore.swift in Sources */,
+				FDC6C08BCF08D9FA76F2F3A7 /* SessionView.swift in Sources */,
+				B7F841FC42E47C1E7885896D /* SettingsView.swift in Sources */,
+				F403587B637F10A9BCE06429 /* SpeakerDiarizationEngine.swift in Sources */,
+				30989BF7FBB11D72D7DB0EB1 /* SpeechLanguage.swift in Sources */,
+				2730CBE522356CE2FF16E956 /* TembraLinks.swift in Sources */,
+				2198AAC309D7D5DBE9B99DCF /* TembraMacApp.swift in Sources */,
+				221390CF6747308A0234F22E /* TextExport.swift in Sources */,
+				B516DAD4BBF57A65C7FE78C2 /* TranscriptView.swift in Sources */,
+				1AF00D7D1AAFDBD9B494547A /* Transcription.swift in Sources */,
+				020F5AB7727F2890D40900C1 /* TranscriptionController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B82649E93DEC6EF9BE68C77F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67E39F25EA39D40DE53C0DBF /* AccessLock.swift in Sources */,
+				C2404FB31662105427C868D9 /* AnalysisPipeline.swift in Sources */,
+				1065278F673B7989DA5D415F /* AnalysisProvider.swift in Sources */,
+				B5B06619913584B5B0665684 /* AnalysisRequest.swift in Sources */,
+				43B2F74FA51361B05702958F /* AppEnvironment.swift in Sources */,
+				F7EFCA1F23B2C8E88038C505 /* AppleSpeechEngine.swift in Sources */,
+				39B2ACB727BA0A49E0581DF1 /* AudioPlayer.swift in Sources */,
+				6D25A57296C3C429254179F9 /* AudioSessionCoordinator.swift in Sources */,
+				92066FC38F12F28AFA03E784 /* CaptureController.swift in Sources */,
+				C8088820233904257A198B78 /* ChatGPTFixtureTests.swift in Sources */,
+				3AFDB326510E5DF042CA0C80 /* ChatGPTService.swift in Sources */,
+				F23C5FF714A09875FFB0650C /* CloudBackup.swift in Sources */,
+				4B204FF957F27395E15D770F /* CloudBackupController.swift in Sources */,
+				F81D0E31F9511302C6712EBC /* CodexAppServer.swift in Sources */,
+				055D2E13977E7CC3FBEAA022 /* DemoContent.swift in Sources */,
+				E0E42B9CCF9421278D3A1AE7 /* Diarization.swift in Sources */,
+				D09CC66F56E56AC4817C541F /* DiarizationController.swift in Sources */,
+				E746988E27F5B19E3E290073 /* JSONValue.swift in Sources */,
+				E4DDF413DBECABA2169D233A /* LocalEnginesTests.swift in Sources */,
+				0889371B06924480C5F436B0 /* Session.swift in Sources */,
+				DE31CD1C644E0C3022DBBC2A /* SessionMerge.swift in Sources */,
+				9F28C5FBF632BB0503FEF0A9 /* SessionStore.swift in Sources */,
+				C2D9741E96F6DF210265B671 /* SpeakerDiarizationEngine.swift in Sources */,
+				25113811068534B6AC60AB7E /* SpeechLanguage.swift in Sources */,
+				31A08D8F5A36420ACC9E3893 /* SyntheticFrenchSpeech.swift in Sources */,
+				A0FA5C734DE6EB15C17C3ECE /* TembraLinks.swift in Sources */,
+				BA6C6B7C6A28BDB15C91B37D /* TextExport.swift in Sources */,
+				4C54C60BD4FAF661E8EC9DA4 /* Transcription.swift in Sources */,
+				BDC6FFC68A1715F486ADB4B8 /* TranscriptionController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6FFBCABFD5F6B4FCEE54E359 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 691F9AA84FD6F23AFC1770EA /* Tembra */;
+			targetProxy = F447593B8F04404075B2148C /* PBXContainerItemProxy */;
+		};
+		743968A412ED2BF52ABC6D09 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 691F9AA84FD6F23AFC1770EA /* Tembra */;
+			targetProxy = EAC8F8472ED3B60E41E0CB89 /* PBXContainerItemProxy */;
+		};
+		D6957803EB540BEE78FD72D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 32EDD763E5D0D25A427E15D2 /* TembraWidgets */;
+			targetProxy = 2FB83E36527CF0214A29FE81 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		17EA54C248AA7163DD302436 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TembraMac/TembraMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = TembraMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.mac;
+				PRODUCT_NAME = Tembra;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3E566294E0AFE3D09847EBD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = TembraWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.controls;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3E666CC4DDB1E37E4F8FFE32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.mactests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		5125C4FCF378417A1A97F2C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.integrationtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tembra.app/Tembra";
+			};
+			name = Release;
+		};
+		562F01AEDEF2F38ACDAED7C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TembraMac/TembraMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = TembraMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.mac;
+				PRODUCT_NAME = Tembra;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		584C4D4CA26F6E054CF21500 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5FM4XV9BSQ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		5D3B1D232827E8B88E83232C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5FM4XV9BSQ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		5F2F34B7809D16BFD9D56A69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Tembra/Tembra.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GAD_APPLICATION_IDENTIFIER = "ca-app-pub-3940256099942544~1458002511";
+				INFOPLIST_FILE = Tembra/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEMBRA_BANNER_AD_UNIT_ID = "ca-app-pub-3940256099942544/2435281174";
+			};
+			name = Debug;
+		};
+		6BD1576E46EAFDCD1785B46C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Tembra;
+			};
+			name = Debug;
+		};
+		76A34CC93B38817F97E833B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.mactests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		7C588FABDBA9F6E0C359871B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Tembra;
+			};
+			name = Release;
+		};
+		7EA262E031F358F3DE92C477 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.integrationtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tembra.app/Tembra";
+			};
+			name = Debug;
+		};
+		963953620A692331EFA647DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = TembraWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra.controls;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C31236436F549B5B105FD52B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Tembra/Tembra.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GAD_APPLICATION_IDENTIFIER = "ca-app-pub-5297935931057062~1385130513";
+				INFOPLIST_FILE = Tembra/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ch.joey.tembra;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEMBRA_BANNER_AD_UNIT_ID = "ca-app-pub-5297935931057062/7837703273";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		08C45FC5EADCC849C9B62E7A /* Build configuration list for PBXNativeTarget "TembraMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17EA54C248AA7163DD302436 /* Debug */,
+				562F01AEDEF2F38ACDAED7C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5709ACE2F9F0E6F3E0FE505F /* Build configuration list for PBXNativeTarget "TembraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BD1576E46EAFDCD1785B46C /* Debug */,
+				7C588FABDBA9F6E0C359871B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C842EAF92400B93BE55E883 /* Build configuration list for PBXNativeTarget "TembraIntegrationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7EA262E031F358F3DE92C477 /* Debug */,
+				5125C4FCF378417A1A97F2C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C3F3C78FE017772BC2CC647C /* Build configuration list for PBXProject "Tembra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				584C4D4CA26F6E054CF21500 /* Debug */,
+				5D3B1D232827E8B88E83232C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C68EAB8E8DA1FA1322802E7D /* Build configuration list for PBXNativeTarget "Tembra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F2F34B7809D16BFD9D56A69 /* Debug */,
+				C31236436F549B5B105FD52B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1011828666F0DAF7AC9C824 /* Build configuration list for PBXNativeTarget "TembraWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E566294E0AFE3D09847EBD6 /* Debug */,
+				963953620A692331EFA647DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D40552E432D07ECC829D9964 /* Build configuration list for PBXNativeTarget "TembraMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E666CC4DDB1E37E4F8FFE32 /* Debug */,
+				76A34CC93B38817F97E833B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C78BDAFE5D31FF9313E7E54D /* XCLocalSwiftPackageReference "Packages/TembraFluidAudio" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TembraFluidAudio;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0765D2027B8DCE8D5E51A5C2 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.13.0;
+			};
+		};
+		38925B6BE3EF08E91BF74722 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		512991E73B91691C1E71A65B /* TembraFluidAudio */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TembraFluidAudio;
+		};
+		72B98223D4BEDCEFEEED5139 /* TembraFluidAudio */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TembraFluidAudio;
+		};
+		95E684B13BF7A796DD9F11F4 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0765D2027B8DCE8D5E51A5C2 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		C30DBC23CC7596CC83A3A2DD /* GoogleUserMessagingPlatform */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 38925B6BE3EF08E91BF74722 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */;
+			productName = GoogleUserMessagingPlatform;
+		};
+		DD6DD4655BABBA029329F75C /* TembraFluidAudio */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TembraFluidAudio;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3221D14963C909A186070CAC /* Project object */;
+}

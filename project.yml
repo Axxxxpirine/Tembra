@@ -1,0 +1,255 @@
+name: Tembra
+options:
+  bundleIdPrefix: ch.joey
+  developmentLanguage: fr
+  deploymentTarget:
+    iOS: '26.0'
+    macOS: '26.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    DEVELOPMENT_TEAM: '5FM4XV9BSQ'
+    MARKETING_VERSION: '1.0.3'
+    CURRENT_PROJECT_VERSION: 8
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_STRICT_CONCURRENCY: complete
+    # Strings are extracted by the compiler into the String Catalogs (Localizable, InfoPlist,
+    # AppShortcuts). Languages: fr (source), en, de, it, es, pt-BR, pt-PT.
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+packages:
+  TembraFluidAudio:
+    path: Packages/TembraFluidAudio
+  GoogleMobileAds:
+    url: https://github.com/googleads/swift-package-manager-google-mobile-ads.git
+    from: 13.13.0
+  GoogleUserMessagingPlatform:
+    url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git
+    from: 3.1.0
+targets:
+  Tembra:
+    type: application
+    platform: iOS
+    sources: [Tembra, Shared]
+    dependencies:
+      - target: TembraWidgets
+      - package: TembraFluidAudio
+        product: TembraFluidAudio
+      - package: GoogleMobileAds
+      - package: GoogleUserMessagingPlatform
+    info:
+      path: Tembra/Info.plist
+      properties:
+        CFBundleDisplayName: Tembra
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        UILaunchScreen: {}
+        NSMicrophoneUsageDescription: Tembra utilise le microphone pour enregistrer vos séances sur cet iPhone.
+        NSFaceIDUsageDescription: Face ID protège l’accès à vos séances.
+        UIBackgroundModes: [audio]
+        NSSupportsLiveActivities: true
+        ITSAppUsesNonExemptEncryption: false
+        NSUserTrackingUsageDescription: Votre choix permet d’afficher des publicités plus pertinentes. Vos séances, transcriptions et comptes rendus ne sont jamais partagés.
+        # AdMob identifiers come from the build settings below.
+        GADApplicationIdentifier: $(GAD_APPLICATION_IDENTIFIER)
+        TembraBannerAdUnitID: $(TEMBRA_BANNER_AD_UNIT_ID)
+        # Google's SKAdNetwork list (developers.google.com/admob/ios/quick-start, copied 19.11.2026).
+        SKAdNetworkItems:
+          - SKAdNetworkIdentifier: 22mmun2rn5.skadnetwork
+          - SKAdNetworkIdentifier: 2fnua5tdw4.skadnetwork
+          - SKAdNetworkIdentifier: 2u9pt9hc89.skadnetwork
+          - SKAdNetworkIdentifier: 3qcr597p9d.skadnetwork
+          - SKAdNetworkIdentifier: 3qy4746246.skadnetwork
+          - SKAdNetworkIdentifier: 3rd42ekr43.skadnetwork
+          - SKAdNetworkIdentifier: 3sh42y64q3.skadnetwork
+          - SKAdNetworkIdentifier: 4468km3ulz.skadnetwork
+          - SKAdNetworkIdentifier: 44jx6755aq.skadnetwork
+          - SKAdNetworkIdentifier: 47vhws6wlr.skadnetwork
+          - SKAdNetworkIdentifier: 4dzt52r2t5.skadnetwork
+          - SKAdNetworkIdentifier: 4fzdc2evr5.skadnetwork
+          - SKAdNetworkIdentifier: 578prtvx9j.skadnetwork
+          - SKAdNetworkIdentifier: 7ug5zh24hu.skadnetwork
+          - SKAdNetworkIdentifier: 8c4e2ghe7u.skadnetwork
+          - SKAdNetworkIdentifier: 8s468mfl3y.skadnetwork
+          - SKAdNetworkIdentifier: 97r2b46745.skadnetwork
+          - SKAdNetworkIdentifier: 9t245vhmpl.skadnetwork
+          - SKAdNetworkIdentifier: a2p9lx4jpn.skadnetwork
+          - SKAdNetworkIdentifier: c3frkrj4fj.skadnetwork
+          - SKAdNetworkIdentifier: c6k4g5qg8m.skadnetwork
+          - SKAdNetworkIdentifier: cp8zw746q7.skadnetwork
+          - SKAdNetworkIdentifier: cstr6suwn9.skadnetwork
+          - SKAdNetworkIdentifier: e5fvkxwrpn.skadnetwork
+          - SKAdNetworkIdentifier: f38h382jlk.skadnetwork
+          - SKAdNetworkIdentifier: gta9lk7p23.skadnetwork
+          - SKAdNetworkIdentifier: hs6bdukanm.skadnetwork
+          - SKAdNetworkIdentifier: k674qkevps.skadnetwork
+          - SKAdNetworkIdentifier: kbd757ywx3.skadnetwork
+          - SKAdNetworkIdentifier: kbmxgpxpgc.skadnetwork
+          - SKAdNetworkIdentifier: klf5c3l5u5.skadnetwork
+          - SKAdNetworkIdentifier: ludvb6z3bs.skadnetwork
+          - SKAdNetworkIdentifier: mlmmfzh3r3.skadnetwork
+          - SKAdNetworkIdentifier: n38lu8286q.skadnetwork
+          - SKAdNetworkIdentifier: p78axxw29g.skadnetwork
+          - SKAdNetworkIdentifier: ppxm28t8ap.skadnetwork
+          - SKAdNetworkIdentifier: s39g8k73mm.skadnetwork
+          - SKAdNetworkIdentifier: su67r6k2v3.skadnetwork
+          - SKAdNetworkIdentifier: t38b2kh725.skadnetwork
+          - SKAdNetworkIdentifier: tl55sbb4fm.skadnetwork
+          - SKAdNetworkIdentifier: uw77j35x4d.skadnetwork
+          - SKAdNetworkIdentifier: v4nxqhlyqp.skadnetwork
+          - SKAdNetworkIdentifier: v72qych5uu.skadnetwork
+          - SKAdNetworkIdentifier: v9wttpbfk9.skadnetwork
+          - SKAdNetworkIdentifier: vutu7akeur.skadnetwork
+          - SKAdNetworkIdentifier: wg4vff78zm.skadnetwork
+          - SKAdNetworkIdentifier: wzmmz9fp6w.skadnetwork
+          - SKAdNetworkIdentifier: y5ghdn5j9k.skadnetwork
+          - SKAdNetworkIdentifier: yclnxrl5pm.skadnetwork
+          - SKAdNetworkIdentifier: ydx93a7ass.skadnetwork
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ch.joey.tembra
+        TARGETED_DEVICE_FAMILY: '1'
+        CODE_SIGN_ENTITLEMENTS: Tembra/Tembra.entitlements
+      configs:
+        # Development builds show Google's test ads; TestFlight and App Store builds use Tembra's
+        # AdMob identifiers (public: they ship inside the app).
+        Debug:
+          GAD_APPLICATION_IDENTIFIER: ca-app-pub-3940256099942544~1458002511
+          TEMBRA_BANNER_AD_UNIT_ID: ca-app-pub-3940256099942544/2435281174
+        Release:
+          GAD_APPLICATION_IDENTIFIER: ca-app-pub-5297935931057062~1385130513
+          TEMBRA_BANNER_AD_UNIT_ID: ca-app-pub-5297935931057062/7837703273
+    entitlements:
+      path: Tembra/Tembra.entitlements
+      properties:
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.ch.joey.tembra
+        com.apple.developer.icloud-services:
+          - CloudDocuments
+        com.apple.developer.ubiquity-container-identifiers:
+          - iCloud.ch.joey.tembra
+        com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)ch.joey.tembra
+  TembraWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [TembraWidgets, Shared]
+    info:
+      path: TembraWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: Tembra Capture
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ch.joey.tembra.controls
+        TARGETED_DEVICE_FAMILY: '1'
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) WIDGET_EXTENSION"
+  TembraMac:
+    type: application
+    platform: macOS
+    # Same core, services and screens as the iPhone app; TembraMac adds the Mac shell,
+    # the menu bar capture and the ChatGPT analysis.
+    sources:
+      - Tembra/Core
+      - Tembra/Services
+      - Tembra/UI
+      - Tembra/Resources
+      - TembraMac
+    dependencies:
+      - package: TembraFluidAudio
+        product: TembraFluidAudio
+    info:
+      path: TembraMac/Info.plist
+      properties:
+        CFBundleDisplayName: Tembra
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        ITSAppUsesNonExemptEncryption: false
+        NSMicrophoneUsageDescription: Tembra utilise le microphone pour enregistrer vos séances sur ce Mac.
+        NSHumanReadableCopyright: © 2026 Axxxxpirine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ch.joey.tembra.mac
+        PRODUCT_NAME: Tembra
+        CODE_SIGN_ENTITLEMENTS: TembraMac/TembraMac.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: TembraMac/TembraMac.entitlements
+      properties:
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.ch.joey.tembra
+        com.apple.developer.icloud-services:
+          - CloudDocuments
+        com.apple.developer.ubiquity-container-identifiers:
+          - iCloud.ch.joey.tembra
+        com.apple.security.device.audio-input: true
+  TembraMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    # Hostless: compiles the shared code directly, so running the tests never opens the app.
+    sources:
+      - Tembra/Core
+      - Tembra/Services
+      - TembraMac/ChatGPT
+      - path: TembraMacTests
+        excludes: ["*.py"]
+      - path: TembraMacTests/fixture_provider.py
+        buildPhase: resources
+      - TestSupport
+    dependencies:
+      - package: TembraFluidAudio
+        product: TembraFluidAudio
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ch.joey.tembra.mactests
+        GENERATE_INFOPLIST_FILE: YES
+  TembraIntegrationTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [IntegrationTests, TestSupport]
+    dependencies:
+      - target: Tembra
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ch.joey.tembra.integrationtests
+        TARGETED_DEVICE_FAMILY: '1'
+        GENERATE_INFOPLIST_FILE: YES
+  TembraUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: Tembra
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ch.joey.tembra.uitests
+        TARGETED_DEVICE_FAMILY: '1'
+        SWIFT_VERSION: '6.0'
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Tembra:
+    build:
+      targets:
+        Tembra: all
+    run:
+      storeKitConfiguration: StoreKit/Tembra.storekit
+    test:
+      targets:
+        - TembraUITests
+        - TembraIntegrationTests
+      gatherCoverageData: false
+  TembraMac:
+    build:
+      targets:
+        TembraMac: all
+    test:
+      targets:
+        - TembraMacTests
+      gatherCoverageData: false

@@ -1,0 +1,37 @@
+# macOS and Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcresult/
+
+# Builds (every build folder starts with "build"), SwiftPM and Python caches
+build*/
+.build/
+.swiftpm/
+Packages/*/.build/
+__pycache__/
+
+# Release files, kept locally
+dist/
+*.xcarchive/
+*.ipa
+*.dmg
+*.zip
+
+# Secrets and signing material: never commit them
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+AuthKey_*
+
+# Recordings: sessions contain real voices
+*.caf
+*.m4a
+*.wav
